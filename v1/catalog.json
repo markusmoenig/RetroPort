@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "games": [
+    {
+      "id": "solid-gold",
+      "platform": "Amiga",
+      "artwork": "artwork/solid-gold-71452ce417a3c610dacda0fbec737a1df1cf109122e2ba5dc797254a397c7fc4.png",
+      "title": "Solid Gold",
+      "author": "Night OWL Design",
+      "description": "Jump, climb, and bounce on enemies while hunting for artefacts across ten levels and four worlds.",
+      "license": "Freeware download · public-domain code and data",
+      "source": "https://aminet.net/package/game/jump/SolidGold",
+      "artwork_credit": {
+        "author": "Gerrit Wille",
+        "license": "Public-domain game graphics",
+        "source": "https://openretro.org/amiga/solid-gold"
+      },
+      "rom": {
+        "url": "https://aminet.net/game/jump/SolidGold.adf",
+        "size": 901120,
+        "sha256": "81a08c1a73be2a5bc8e06f351572d3203d520293054ba833031268d6e7ffe0a6",
+        "local": "roms/solid-gold-81a08c1a73be2a5bc8e06f351572d3203d520293054ba833031268d6e7ffe0a6.adf"
+      },
+      "genre": "Platformer"
+    },
+    {
+      "id": "core-escape",
+      "platform": "Atari 2600",
+      "artwork": "artwork/core-escape-728043db57f3bd8d7366971b1c460107fc4f0b685b9d8c5b90ce65bdb302d0c8.png",
+      "title": "Core Escape",
+      "author": "Murilo M. Grosso",
+      "description": "Climb through caves, jungles, and mountains as lava rises behind you. Use the joystick to find a path and see how high you can reach.",
+      "license": "CC0-1.0",
+      "source": "https://github.com/murilomgrosso/Core-Escape/tree/8cdce9be1d4df120ba5a8fa3b8608876d287467f",
+      "artwork_credit": {
+        "author": "Murilo M. Grosso · in-game capture by RetroPort",
+        "license": "CC0-1.0",
+        "source": "https://github.com/murilomgrosso/Core-Escape/tree/8cdce9be1d4df120ba5a8fa3b8608876d287467f"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/murilomgrosso/Core-Escape/8cdce9be1d4df120ba5a8fa3b8608876d287467f/bin/core-escape.asm.bin",
+        "size": 4096,
+        "sha256": "e0f65c4835ebfc709ab6710d79e04a7341c37de29a9bb439a740c02f789b0e75",
+        "local": "roms/core-escape-e0f65c4835ebfc709ab6710d79e04a7341c37de29a9bb439a740c02f789b0e75.bin"
+      },
+      "genre": "Action"
+    },
+    {
+      "id": "terra7",
+      "platform": "Atari 2600",
+      "artwork": "artwork/terra7-5db49be6b05dc837970df54c6cd5d0eda14d974ef1d04cfe2f5a5f1190b8c352.png",
+      "title": "Terra7",
+      "author": "Cisano Carmelo",
+      "description": "Fly a robot through waves of invaders, rescue drifting astronauts, and charge a satellite laser to defend Terra7.",
+      "license": "GPL-3.0-or-later",
+      "source": "https://github.com/Cisano/Terra7/tree/586275f58091f330e93bb9604b339a24477c009c",
+      "artwork_credit": {
+        "author": "Cisano Carmelo · in-game capture by RetroPort",
+        "license": "GPL-3.0-or-later",
+        "source": "https://github.com/Cisano/Terra7/tree/586275f58091f330e93bb9604b339a24477c009c"
+      },
+      "rom": {
+        "url": "https://fredygames.com/bundles/terra7/70087f349884.a26",
+        "size": 4096,
+        "sha256": "70087f3498843823b76587a3986a211f9ef35353453134346c99446f3db4e64e",
+        "local": "roms/terra7-70087f3498843823b76587a3986a211f9ef35353453134346c99446f3db4e64e.a26"
+      },
+      "genre": "Shooter",
+      "featured": true
+    },
+    {
+      "id": "8-bit-island",
+      "platform": "Commodore 64",
+      "artwork": "artwork/8-bit-island-cc3e135493419561639214e6fb58ca957315a45e29f92740605c50c0a7cf8b3a.png",
+      "title": "8 Bit Island",
+      "author": "gpowerf",
+      "description": "Explore a small island in a Commodore BASIC text adventure with 20 locations and multiple endings.",
+      "license": "MIT",
+      "source": "https://github.com/gpowerf/8bitisland",
+      "artwork_credit": {
+        "author": "RetroPort, based on gpowerf’s BASIC intro",
+        "license": "MIT",
+        "source": "https://github.com/gpowerf/8bitisland/blob/main/eadventure.bas"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gpowerf/8bitisland/main/eadventure.prg",
+        "size": 32525,
+        "sha256": "b0f6d28ba606623a8ec6b581bdb3d8a29c32f205ca09ee1cb63e26c4d9a8116c",
+        "local": "roms/8-bit-island-b0f6d28ba606623a8ec6b581bdb3d8a29c32f205ca09ee1cb63e26c4d9a8116c.prg"
+      },
+      "genre": "Adventure"
+    },
+    {
+      "id": "oblast",
+      "platform": "Commodore 64",
+      "artwork": "artwork/oblast-2f8c29d2b88fdbf67bdee8c8810bf8d14180db81ffa70f6963806b66552288f5.png",
+      "title": "Oblast",
+      "author": "Cameron Kaiser",
+      "description": "Dodge chain reactions, blast your way across a minefield, and clear targets in a fast arcade game.",
+      "license": "Floodgap Free Software License",
+      "source": "https://github.com/classilla/oblast",
+      "artwork_credit": {
+        "author": "Cameron Kaiser",
+        "license": "Floodgap Free Software License",
+        "source": "https://github.com/classilla/oblast/blob/main/pics/vice-screen-2025112522101417.png"
+      },
+      "rom": {
+        "url": "https://github.com/classilla/oblast/releases/download/1.0/oblastu.prg",
+        "size": 50566,
+        "sha256": "24c2fd648bd8e49598997628b055f12b624af5554cab3af2e643b738e4d1d456",
+        "local": "roms/oblast-24c2fd648bd8e49598997628b055f12b624af5554cab3af2e643b738e4d1d456.prg"
+      },
+      "genre": "Arcade"
+    },
+    {
+      "id": "225",
+      "platform": "Game Gear",
+      "artwork": "artwork/225-9ba7c46a0e3f11129f43f77a8d4994e4a1a93fab0cd5a5b75166fe17944147b5.png",
+      "title": "225",
+      "author": "Pineberry Fox",
+      "description": "Solve a sliding puzzle where every tile is a smaller sliding puzzle. Rearrange the big board, then put each of its fifteen small boards in order.",
+      "license": "MIT",
+      "source": "https://github.com/pineberryfox/225/tree/13bdf5f",
+      "artwork_credit": {
+        "author": "Pineberry Fox · in-game capture by RetroPort",
+        "license": "MIT",
+        "source": "https://github.com/pineberryfox/225/tree/13bdf5f"
+      },
+      "rom": {
+        "url": "https://fredygames.com/bundles/225/e58350458f17.gg",
+        "size": 32768,
+        "sha256": "e58350458f17697a1db42c58e259b8f55f5f1243dbd0234b908b16ff852e5a2e",
+        "local": "roms/225-e58350458f17697a1db42c58e259b8f55f5f1243dbd0234b908b16ff852e5a2e.gg"
+      },
+      "genre": "Puzzle"
+    },
+    {
+      "id": "2048-gb",
+      "platform": "Game Boy",
+      "artwork": "artwork/2048-gb-00e896349415bad19acfd0040965959324cdcb39f09795201d0807dfa13c3840.png",
+      "title": "2048-gb",
+      "author": "Sanqui",
+      "description": "Slide numbered tiles and merge matching pairs to work your way up to 2048.",
+      "license": "zlib",
+      "source": "https://github.com/Sanqui/2048-gb",
+      "artwork_credit": {
+        "author": "beware and Sanqui",
+        "license": "zlib",
+        "source": "https://github.com/Sanqui/2048-gb"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbdev/database/master/entries/2048gb/2048.gb",
+        "size": 32768,
+        "sha256": "3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f",
+        "local": "roms/2048-gb-3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f.gb"
+      },
+      "genre": "Puzzle"
+    },
+    {
+      "id": "dawn-will-come",
+      "platform": "Game Boy",
+      "artwork": "artwork/dawn-will-come-24005fe3d4712fe53bd2ab170ba04b926dbe2d1a7c005162813bed1fd49a1199.png",
+      "title": "Dawn Will Come",
+      "author": "eishiya, H0lyhandgrenade and Kezia Salmon",
+      "description": "Keep a group of survivors alive by searching for supplies, keeping guard, and deciding when to move camp.",
+      "license": "MIT code · CC BY 4.0 art and music",
+      "source": "https://github.com/eishiya/DawnWillCome",
+      "artwork_credit": {
+        "author": "H0lyhandgrenade and eishiya",
+        "license": "CC BY 4.0",
+        "source": "https://eishiya.itch.io/dawn-will-come"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbdev/database/master/entries/dawn-will-come/DawnWillCome.gb",
+        "size": 2097152,
+        "sha256": "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f",
+        "local": "roms/dawn-will-come-3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f.gb"
+      },
+      "genre": "Survival"
+    },
+    {
+      "id": "millennium-gun",
+      "platform": "Game Boy",
+      "artwork": "artwork/millennium-gun-82c51fefc0a484e92a6e7d3011212c88a19c5d7b6112984b79bbe0d8447f508b.png",
+      "title": "Millennium Gun",
+      "author": "Finny (Gonçalo Alves Limas)",
+      "description": "Blast your way across a desert as a robot bounty hunter. The gun’s recoil doubles as a way to launch yourself over hazards.",
+      "license": "0BSD game code · CC0 art and audio · MIT plugin",
+      "source": "https://flightbun.itch.io/millennium-gun",
+      "artwork_credit": {
+        "author": "Finny",
+        "license": "CC0 1.0",
+        "source": "https://flightbun.itch.io/millennium-gun"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbdev/database/master/entries/flightbun_millennium-gun/files/millennium-gun_jam.gb",
+        "size": 524288,
+        "sha256": "008459a4d209e694495c98b4add746d8f7f3955b4793efc21bdb091e082cd2f5",
+        "local": "roms/millennium-gun-008459a4d209e694495c98b4add746d8f7f3955b4793efc21bdb091e082cd2f5.gb"
+      },
+      "genre": "Platformer",
+      "featured": true
+    },
+    {
+      "id": "tobutobugirl",
+      "platform": "Game Boy",
+      "artwork": "artwork/tobutobugirl-ebee78b19ef27a632514b50e40d26b8e6425872e45adb0ca5eb4ac14e0716033.png",
+      "title": "Tobu Tobu Girl",
+      "author": "Tangram Games",
+      "description": "Bounce, flap and dash skyward to rescue a runaway cat.",
+      "license": "MIT code · CC BY 4.0 art and audio",
+      "source": "https://github.com/SimonLarsen/tobutobugirl",
+      "artwork_credit": {
+        "author": "Tangram Games",
+        "license": "CC BY 4.0",
+        "source": "https://github.com/SimonLarsen/tobutobugirl/blob/master/data/bg/titlescreen.png"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbdev/database/master/entries/tobutobugirl/tobu.gb",
+        "size": 262144,
+        "sha256": "5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f",
+        "local": "roms/tobutobugirl-5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f.gb"
+      },
+      "genre": "Platformer"
+    },
+    {
+      "id": "butano-fighter",
+      "platform": "Game Boy Advance",
+      "artwork": "artwork/butano-fighter-c80b15b48576ffd8e96a7c80c309c4989a848a38483fc15a3a0369a80dc6d835.png",
+      "title": "Butano Fighter",
+      "author": "GValiente and contributors",
+      "description": "Dodge dense bullet patterns, collect weapon upgrades, and fight bosses in a vertical shoot ’em up.",
+      "license": "zlib code · CC BY-NC-SA 4.0 assets",
+      "source": "https://github.com/GValiente/butano/tree/master/games/butano-fighter",
+      "artwork_credit": {
+        "author": "GValiente and contributors",
+        "license": "CC BY-NC-SA 4.0",
+        "source": "https://gvaliente.itch.io/butano-fighter"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbadev-org/games/master/entries/butano-fighter/butano-fighter.gba",
+        "size": 3482456,
+        "sha256": "343782e77ce2bf61d27928e2eb86a2238b67145df194fb7dae3dddcd1a13009c",
+        "local": "roms/butano-fighter-343782e77ce2bf61d27928e2eb86a2238b67145df194fb7dae3dddcd1a13009c.gba"
+      },
+      "genre": "Arcade",
+      "featured": true
+    },
+    {
+      "id": "dusky-dungeon",
+      "platform": "Game Boy Color",
+      "artwork": "artwork/dusky-dungeon-f0d385af373ec949b90231315fa48b93274f7c990be6290fa7ff2ffbb15c2aad.png",
+      "title": "Dusky Dungeon",
+      "author": "invertedHat",
+      "description": "Descend into a pixel-art dungeon as an apprentice of the Cat School. This demo has one level and a boss.",
+      "license": "MIT code · CC BY 4.0 graphics · see credits for fonts and music",
+      "source": "https://github.com/inverted-hat/duskyDungeon",
+      "artwork_credit": {
+        "author": "invertedHat",
+        "license": "CC BY 4.0",
+        "source": "https://invertedhat.itch.io/dusky-dungeon"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbdev/database/master/entries/dusky-dungeon/DuskyDungeon-0.2.0.gb",
+        "size": 524288,
+        "sha256": "6e9dbac346dd6cbff6d01d00e58875e30e4c3f12cbf308f69a7a926295f196f2",
+        "local": "roms/dusky-dungeon-6e9dbac346dd6cbff6d01d00e58875e30e4c3f12cbf308f69a7a926295f196f2.gb"
+      },
+      "genre": "Action"
+    },
+    {
+      "id": "postie",
+      "platform": "Game Boy Color",
+      "artwork": "artwork/postie-180f05480ccdedad3a19f1f2c1bc4927841c3b75a92c00b528240575dd036e9d.png",
+      "title": "Postie",
+      "author": "invertedHat",
+      "description": "Wall-jump and throw bounce balls to race up a castle tower in a precision platformer inspired by Celeste.",
+      "license": "MIT code · CC BY 4.0 assets",
+      "source": "https://github.com/inverted-hat/postie",
+      "artwork_credit": {
+        "author": "invertedHat",
+        "license": "CC BY 4.0",
+        "source": "https://invertedhat.itch.io/postie"
+      },
+      "rom": {
+        "url": "https://raw.githubusercontent.com/gbdev/database/master/entries/postie/Postie-1.1.gbc",
+        "size": 262144,
+        "sha256": "a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98",
+        "local": "roms/postie-a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98.gbc"
+      },
+      "genre": "Platformer",
+      "featured": true
+    },
+    {
+      "id": "ucity",
+      "platform": "Game Boy Color",
+      "artwork": "artwork/ucity-f17e624f6534be0c2a883fce3bc9c58f81dac467fd4dac65fb9707557d71d380.png",
+      "title": "µCity",
+      "author": "Antonio Niño Díaz",
+      "description": "Zone districts, lay roads and grow a city on a Game Boy Color.",
+      "license": "GPL-3.0-or-later code · CC BY-SA 4.0 media",
+      "source": "https://github.com/AntonioND/ucity/tree/v1.3",
+      "artwork_credit": {
+        "author": "Antonio Niño Díaz",
+        "license": "CC BY-SA 4.0",
+        "source": "https://github.com/AntonioND/ucity/blob/master/screenshot.png"
+      },
+      "rom": {
+        "url": "https://github.com/AntonioND/ucity/releases/download/v1.3/ucity.gbc",
+        "size": 131072,
+        "sha256": "9422ee2ca7b7ea1d46b58b2a429fff3f354dfd3e732dee1e7ae6220f148ce6e0",
+        "local": "roms/ucity-9422ee2ca7b7ea1d46b58b2a429fff3f354dfd3e732dee1e7ae6220f148ce6e0.gbc"
+      },
+      "genre": "City builder"
+    },
+    {
+      "id": "balloon-master",
+      "platform": "Master System",
+      "artwork": "artwork/balloon-master-05a65ce3703454dd9ddd473c337f34a231fed8829da6f4708b698a1ea8b7ba7d.png",
+      "title": "Balloon Master",
+      "author": "Retro Computer Dresden e.V. and contributors",
+      "description": "Pilot a hot-air balloon through scrolling worlds. Change altitude to dodge hazards and collect fuel before you drift into trouble.",
+      "license": "MIT",
+      "source": "https://github.com/joergsf4/balloon-master/tree/v0.2.2-beta",
+      "artwork_credit": {
+        "author": "Retro Computer Dresden e.V. and contributors · in-game capture by RetroPort",
+        "license": "MIT",
+        "source": "https://github.com/joergsf4/balloon-master/tree/v0.2.2-beta"
+      },
+      "rom": {
+        "url": "https://fredygames.com/bundles/balloon-master/25ff474107fd.sms",
+        "size": 262144,
+        "sha256": "25ff474107fdfb879b11a65c696a4e29c31b1a8f4ca9939ef52ac1e54429ae13",
+        "local": "roms/balloon-master-25ff474107fdfb879b11a65c696a4e29c31b1a8f4ca9939ef52ac1e54429ae13.sms"
+      },
+      "genre": "Action"
+    },
+    {
+      "id": "miniplanets-remix",
+      "platform": "Mega Drive / Genesis",
+      "artwork": "artwork/miniplanets-remix-bfa1b2433b70ac964b3ff1cf32dd793f9d6e8be627f088e3b4697b61fa56fe74.png",
+      "title": "Miniplanets REMIX",
+      "author": "Javier Degirolmo (Sik)",
+      "description": "Run and jump around tiny planets, collect crystals, and rescue Qisha’s children. Each world wraps around under your feet.",
+      "license": "zlib",
+      "source": "https://github.com/sikthehedgehog/miniplanets/tree/0ac9c395289cc5d0837c96d45e61a27300e8eebc",
+      "artwork_credit": {
+        "author": "Javier Degirolmo · in-game capture by RetroPort",
+        "license": "zlib",
+        "source": "https://github.com/sikthehedgehog/miniplanets/tree/0ac9c395289cc5d0837c96d45e61a27300e8eebc"
+      },
+      "rom": {
+        "url": "https://fredygames.com/bundles/miniplanets-remix/e8aee1b9fedc.gen",
+        "size": 524288,
+        "sha256": "e8aee1b9fedca87b638a7624709d7f6e1a2aff8a5222083346d1cd63963acbe7",
+        "local": "roms/miniplanets-remix-e8aee1b9fedca87b638a7624709d7f6e1a2aff8a5222083346d1cd63963acbe7.gen"
+      },
+      "genre": "Platformer",
+      "featured": true
+    },
+    {
+      "id": "void-lancer",
+      "platform": "NES",
+      "artwork": "artwork/void-lancer-14844e605b5bf637ad226aba3a67d75580c517e25da6e30d4add6a25106a9085.png",
+      "title": "VOID LANCER",
+      "author": "Riyoway",
+      "description": "Pilot a fighter through enemy waves, grab power-ups, and build your score in an original vertical shooter.",
+      "license": "MIT",
+      "source": "https://github.com/Riyoway/void-lancer-nes/tree/v1.0.0",
+      "artwork_credit": {
+        "author": "Riyoway",
+        "license": "MIT",
+        "source": "https://github.com/Riyoway/void-lancer-nes/tree/v1.0.0"
+      },
+      "rom": {
+        "url": "https://github.com/Riyoway/void-lancer-nes/releases/download/v1.0.0/VOID-LANCER-v1.0.0.nes",
+        "size": 40976,
+        "sha256": "5eb801aca68131a3d17fa82d8901d46f6098b878d1e00cd1c47d00c001c2405a",
+        "local": "roms/void-lancer-5eb801aca68131a3d17fa82d8901d46f6098b878d1e00cd1c47d00c001c2405a.nes"
+      },
+      "genre": "Arcade",
+      "featured": true
+    },
+    {
+      "id": "gothicvania",
+      "platform": "SNES",
+      "artwork": "artwork/gothicvania-324be7955d2e46281e52d2175e5c7bbdade17dfa84e60132c78de940e7bffce7.png",
+      "title": "Gothicvania",
+      "author": "Tom D (donth77)",
+      "description": "Explore a haunted graveyard and fight skeletons and ghosts with a sword in this short action-platformer demo.",
+      "license": "MIT project · CC0 source artwork",
+      "source": "https://github.com/donth77/snes-homebrew/tree/v1.0.0",
+      "artwork_credit": {
+        "author": "Tom D and ansimuz",
+        "license": "MIT screenshot · CC0 source artwork",
+        "source": "https://github.com/donth77/snes-homebrew/blob/v1.0.0/media/gothicvania.png"
+      },
+      "rom": {
+        "url": "https://github.com/donth77/snes-homebrew/releases/download/v1.0.0/gothicvania.sfc",
+        "size": 524288,
+        "sha256": "11d32045c69839309490676fe2dd46e3385806f79c8dad279c2d1f4ffa6027df",
+        "local": "roms/gothicvania-11d32045c69839309490676fe2dd46e3385806f79c8dad279c2d1f4ffa6027df.sfc"
+      },
+      "genre": "Platformer",
+      "featured": true
+    }
+  ]
+}

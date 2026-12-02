@@ -1,0 +1,7 @@
+Postie by invertedHat, Game Boy Showdown 2022.
+
+Licensing as declared at https://invertedhat.itch.io/postie:
+Code: MIT License (https://opensource.org/license/mit).
+Assets: Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+
+Credits: Thaleah logo font by TinyWorlds. Music remix by Tronimal.
