@@ -1,8 +1,12 @@
-# RetroPort for Mac
+# RetroPort
 
-RetroPort opens to a featured carousel and game shelves you can filter by platform. Rust renders Discover, Library, and the Libretro game frames through the same wgpu/Metal surface. Every catalogue game is playable on Mac and web across Game Boy, Game Boy Color, Game Boy Advance, NES, SNES, Commodore 64, Amiga, Atari 2600, Sega Master System, Mega Drive / Genesis, and Game Gear. RetroPort opens the emulator automatically when you press Play.
+RetroPort is a shared library of freely distributable games for classic hardware. Browse featured games, filter by system, and press **Play** to start the emulator. The catalogue includes Game Boy, Game Boy Color, Game Boy Advance, NES, SNES, Commodore 64, Amiga, Atari 2600, Sega Master System, Mega Drive / Genesis, and Game Gear.
 
-From this directory on a Mac with Rust and the Xcode command-line tools installed, run:
+Native builds are available for macOS, iPadOS, and tvOS. Windows and Linux users can play through the [web build](website/README.md) in a compatible browser. Native Windows and Linux support is planned.
+
+## macOS
+
+On a Mac with Rust and the Xcode command-line tools installed, run these commands from the repository root.
 
 ```sh
 ./scripts/fetch-macos-cores.sh
