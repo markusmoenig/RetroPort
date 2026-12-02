@@ -1,0 +1,18 @@
+title = "Millennium Gun"
+author = "Finny (Gonçalo Alves Limas)"
+description = "Blast your way across a desert as a robot bounty hunter. The gun’s recoil doubles as a way to launch yourself over hazards."
+genre = "Platformer"
+license = "0BSD game code · CC0 art and audio · MIT plugin"
+source = "https://flightbun.itch.io/millennium-gun"
+featured = true
+
+[artwork_credit]
+author = "Finny"
+license = "CC0 1.0"
+source = "https://flightbun.itch.io/millennium-gun"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbdev/database/master/entries/flightbun_millennium-gun/files/millennium-gun_jam.gb"
+size = 524288
+sha256 = "008459a4d209e694495c98b4add746d8f7f3955b4793efc21bdb091e082cd2f5"
+file = "millennium-gun_jam.gb"

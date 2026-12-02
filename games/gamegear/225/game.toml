@@ -1,0 +1,17 @@
+title = "225"
+author = "Pineberry Fox"
+description = "Solve a sliding puzzle where every tile is a smaller sliding puzzle. Rearrange the big board, then put each of its fifteen small boards in order."
+genre = "Puzzle"
+license = "MIT"
+source = "https://github.com/pineberryfox/225/tree/13bdf5f"
+
+[artwork_credit]
+author = "Pineberry Fox · in-game capture by RetroPort"
+license = "MIT"
+source = "https://github.com/pineberryfox/225/tree/13bdf5f"
+
+[rom]
+url = "https://fredygames.com/bundles/225/e58350458f17.gg"
+size = 32768
+sha256 = "e58350458f17697a1db42c58e259b8f55f5f1243dbd0234b908b16ff852e5a2e"
+file = "225.gg"

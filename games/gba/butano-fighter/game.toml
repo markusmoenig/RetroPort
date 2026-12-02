@@ -1,0 +1,18 @@
+title = "Butano Fighter"
+author = "GValiente and contributors"
+description = "Dodge dense bullet patterns, collect weapon upgrades, and fight bosses in a vertical shoot ’em up."
+genre = "Arcade"
+license = "zlib code · CC BY-NC-SA 4.0 assets"
+source = "https://github.com/GValiente/butano/tree/master/games/butano-fighter"
+featured = true
+
+[artwork_credit]
+author = "GValiente and contributors"
+license = "CC BY-NC-SA 4.0"
+source = "https://gvaliente.itch.io/butano-fighter"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbadev-org/games/master/entries/butano-fighter/butano-fighter.gba"
+size = 3482456
+sha256 = "343782e77ce2bf61d27928e2eb86a2238b67145df194fb7dae3dddcd1a13009c"
+file = "butano-fighter.gba"

@@ -1,0 +1,18 @@
+title = "Terra7"
+author = "Cisano Carmelo"
+description = "Fly a robot through waves of invaders, rescue drifting astronauts, and charge a satellite laser to defend Terra7."
+genre = "Shooter"
+license = "GPL-3.0-or-later"
+source = "https://github.com/Cisano/Terra7/tree/586275f58091f330e93bb9604b339a24477c009c"
+featured = true
+
+[artwork_credit]
+author = "Cisano Carmelo · in-game capture by RetroPort"
+license = "GPL-3.0-or-later"
+source = "https://github.com/Cisano/Terra7/tree/586275f58091f330e93bb9604b339a24477c009c"
+
+[rom]
+url = "https://fredygames.com/bundles/terra7/70087f349884.a26"
+size = 4096
+sha256 = "70087f3498843823b76587a3986a211f9ef35353453134346c99446f3db4e64e"
+file = "terra7.a26"

@@ -1,0 +1,19 @@
+title = "Tobu Tobu Girl"
+author = "Tangram Games"
+description = "Bounce, flap and dash skyward to rescue a runaway cat."
+license = "MIT code · CC BY 4.0 art and audio"
+source = "https://github.com/SimonLarsen/tobutobugirl"
+
+genre = "Platformer"
+featured = false
+
+[artwork_credit]
+author = "Tangram Games"
+license = "CC BY 4.0"
+source = "https://github.com/SimonLarsen/tobutobugirl/blob/master/data/bg/titlescreen.png"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbdev/database/master/entries/tobutobugirl/tobu.gb"
+size = 262_144
+sha256 = "5d3871cae77db2287807e8914fd21f76203e73aa3fec20955489d45cb4571d8f"
+file = "tobu.gb"

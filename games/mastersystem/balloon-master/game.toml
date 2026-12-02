@@ -1,0 +1,17 @@
+title = "Balloon Master"
+author = "Retro Computer Dresden e.V. and contributors"
+description = "Pilot a hot-air balloon through scrolling worlds. Change altitude to dodge hazards and collect fuel before you drift into trouble."
+genre = "Action"
+license = "MIT"
+source = "https://github.com/joergsf4/balloon-master/tree/v0.2.2-beta"
+
+[artwork_credit]
+author = "Retro Computer Dresden e.V. and contributors · in-game capture by RetroPort"
+license = "MIT"
+source = "https://github.com/joergsf4/balloon-master/tree/v0.2.2-beta"
+
+[rom]
+url = "https://fredygames.com/bundles/balloon-master/25ff474107fd.sms"
+size = 262144
+sha256 = "25ff474107fdfb879b11a65c696a4e29c31b1a8f4ca9939ef52ac1e54429ae13"
+file = "balloon-master.sms"

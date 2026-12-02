@@ -1,0 +1,25 @@
+{
+  "name": "retroport-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server 8080 --bind 127.0.0.1 --directory dist"
+  },
+  "dependencies": {
+    "@emulatorjs/core-genesis_plus_gx": "4.2.3",
+    "@emulatorjs/core-puae": "4.2.3",
+    "@emulatorjs/core-stella2014": "4.2.3",
+    "@emulatorjs/core-vice_x64sc": "4.2.3",
+    "@emulatorjs/emulatorjs": "4.2.3",
+    "@wasm-gaming/mgba-wasm": "0.3.1",
+    "@wasm-gaming/snes9x-wasm": "0.3.1",
+    "jsnes": "3.0.0",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.0"
+  }
+}

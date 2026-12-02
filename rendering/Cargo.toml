@@ -1,0 +1,11 @@
+[package]
+name = "retroport-rendering"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+egui = "0.36.2"
+egui-wgpu = { version = "0.36.2", default-features = false }
+retroport-emulation = { path = "../emulation" }
+wgpu = { version = "30.0.2", default-features = false, features = ["metal", "std", "wgsl"] }

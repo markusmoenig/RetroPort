@@ -1,0 +1,18 @@
+title = "Dawn Will Come"
+author = "eishiya, H0lyhandgrenade and Kezia Salmon"
+description = "Keep a group of survivors alive by searching for supplies, keeping guard, and deciding when to move camp."
+genre = "Survival"
+license = "MIT code · CC BY 4.0 art and music"
+source = "https://github.com/eishiya/DawnWillCome"
+featured = false
+
+[artwork_credit]
+author = "H0lyhandgrenade and eishiya"
+license = "CC BY 4.0"
+source = "https://eishiya.itch.io/dawn-will-come"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbdev/database/master/entries/dawn-will-come/DawnWillCome.gb"
+size = 2097152
+sha256 = "3a3b9881b5a3a3708e217efd73f443f6a97782d3b0d3a2086e1a00ac176e5e9f"
+file = "DawnWillCome.gb"

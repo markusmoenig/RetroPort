@@ -1,0 +1,18 @@
+title = "2048-gb"
+author = "Sanqui"
+description = "Slide numbered tiles and merge matching pairs to work your way up to 2048."
+genre = "Puzzle"
+license = "zlib"
+source = "https://github.com/Sanqui/2048-gb"
+featured = false
+
+[artwork_credit]
+author = "beware and Sanqui"
+license = "zlib"
+source = "https://github.com/Sanqui/2048-gb"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbdev/database/master/entries/2048gb/2048.gb"
+size = 32768
+sha256 = "3ea2376b15b34bd26b10e6b31d2753bf8b086098dbdb5ee84d9c0f03d66d3d7f"
+file = "2048.gb"

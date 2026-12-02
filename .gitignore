@@ -1,0 +1,10 @@
+.DS_Store
+xcuserdata/
+/apple/DerivedData/
+
+/target/
+
+/cores/macos-aarch64/
+/cores/macos-x86_64/
+/cores/ios-aarch64/
+/cores/tvos-aarch64/

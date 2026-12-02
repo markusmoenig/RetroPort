@@ -1,0 +1,41 @@
+Miniplanets REMIX — licença
+===========================
+
+Miniplanets é um jogo homebrew para o Mega Drive (um jogo novo, feito por um desenvolvedor
+independente, não um lançamento comercial), de Javier Degirolmo, conhecido como Sik. O jogo inteiro,
+incluindo código, gráficos, músicas, efeitos sonoros e o driver de som Sona, está publicado pelo autor
+sob a licença zlib, que permite qualquer uso, inclusive comercial ("Permission is granted to anyone to
+use this software for any purpose, including commercial applications").
+
+O que este site serve: a ROM "Miniplanets REMIX Ver (REV04).bin" que o autor versiona no repositório
+oficial, fixada no commit 0ac9c395289cc5d0837c96d45e61a27300e8eebc
+(https://github.com/sikthehedgehog/miniplanets), sem alterações, rodando no emulador ClownMDEmu.
+
+O jogo também é vendido em cartucho pelo autor e por distribuidoras; a ROM publicada no repositório é
+o jogo completo, sob a mesma licença, e não uma demonstração.
+
+Projeto: https://sik.itch.io/miniplanets
+Repositório: https://github.com/sikthehedgehog/miniplanets
+
+------------------------------------------------------------------------------
+Miniplanets — LICENSE.txt (commit 0ac9c39)
+------------------------------------------------------------------------------
+
+©2016, 2022 Javier Degirolmo
+
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+

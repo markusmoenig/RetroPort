@@ -1,0 +1,18 @@
+title = "Dusky Dungeon"
+author = "invertedHat"
+description = "Descend into a pixel-art dungeon as an apprentice of the Cat School. This demo has one level and a boss."
+genre = "Action"
+license = "MIT code · CC BY 4.0 graphics · see credits for fonts and music"
+source = "https://github.com/inverted-hat/duskyDungeon"
+featured = false
+
+[artwork_credit]
+author = "invertedHat"
+license = "CC BY 4.0"
+source = "https://invertedhat.itch.io/dusky-dungeon"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbdev/database/master/entries/dusky-dungeon/DuskyDungeon-0.2.0.gb"
+size = 524288
+sha256 = "6e9dbac346dd6cbff6d01d00e58875e30e4c3f12cbf308f69a7a926295f196f2"
+file = "DuskyDungeon-0.2.0.gb"

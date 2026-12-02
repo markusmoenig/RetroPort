@@ -1,0 +1,66 @@
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        A00000000000000000000001 = {isa = PBXBuildFile; fileRef = A00000000000000000000002; };
+        A00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/RetroPortApp.swift; sourceTree = SOURCE_ROOT; };
+        A00000000000000000000003 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RetroPort.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = App/RetroPort-Bridging-Header.h; sourceTree = SOURCE_ROOT; };
+        A00000000000000000000005 = {isa = PBXGroup; children = (A00000000000000000000002, A00000000000000000000004, A00000000000000000000024, A00000000000000000000006); sourceTree = "<group>"; };
+        A00000000000000000000006 = {isa = PBXGroup; children = (A00000000000000000000003); name = Products; sourceTree = "<group>"; };
+        A00000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000008 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000009 = {
+            isa = PBXShellScriptBuildPhase;
+            alwaysOutOfDate = 1;
+            buildActionMask = 2147483647;
+            files = ();
+            name = "Build Rust player";
+            outputPaths = ("$(BUILT_PRODUCTS_DIR)/libretroport_apple.a");
+            runOnlyForDeploymentPostprocessing = 0;
+            shellPath = /bin/sh;
+            shellScript = "\"$SRCROOT/build-rust.sh\"\n";
+        };
+        A00000000000000000000010 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000013;
+            buildPhases = (A00000000000000000000009, A00000000000000000000007, A00000000000000000000008, A00000000000000000000018);
+            buildRules = ();
+            dependencies = ();
+            name = RetroPort;
+            productName = RetroPort;
+            productReference = A00000000000000000000003;
+            productType = "com.apple.product-type.application";
+        };
+        A00000000000000000000011 = {
+            isa = PBXProject;
+            attributes = { LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; };
+            buildConfigurationList = A00000000000000000000012;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = A00000000000000000000005;
+            productRefGroup = A00000000000000000000006;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A00000000000000000000010);
+        };
+        A00000000000000000000012 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000014, A00000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A00000000000000000000013 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000016, A00000000000000000000017); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A00000000000000000000014 = {isa = XCBuildConfiguration; buildSettings = {}; name = Debug; };
+        A00000000000000000000015 = {isa = XCBuildConfiguration; buildSettings = {}; name = Release; };
+        A00000000000000000000016 = {isa = XCBuildConfiguration; baseConfigurationReference = A00000000000000000000019; buildSettings = {SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+        A00000000000000000000017 = {isa = XCBuildConfiguration; baseConfigurationReference = A00000000000000000000019; buildSettings = {SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+        A00000000000000000000018 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000020, A00000000000000000000021, A00000000000000000000025); runOnlyForDeploymentPostprocessing = 0; };
+        A00000000000000000000019 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App/RetroPort.xcconfig; sourceTree = SOURCE_ROOT; };
+        A00000000000000000000020 = {isa = PBXBuildFile; fileRef = A00000000000000000000022; };
+        A00000000000000000000021 = {isa = PBXBuildFile; fileRef = A00000000000000000000023; };
+        A00000000000000000000022 = {isa = PBXFileReference; lastKnownFileType = text; path = ../cores/sameboy/LICENSE; sourceTree = SOURCE_ROOT; };
+        A00000000000000000000023 = {isa = PBXFileReference; lastKnownFileType = text; path = ../games/gb/tobutobugirl/LICENSE-MIT.txt; sourceTree = SOURCE_ROOT; };
+        A00000000000000000000024 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+        A00000000000000000000025 = {isa = PBXBuildFile; fileRef = A00000000000000000000024; };
+    };
+    rootObject = A00000000000000000000011;
+}

@@ -1,0 +1,18 @@
+title = "Solid Gold"
+author = "Night OWL Design"
+description = "Jump, climb, and bounce on enemies while hunting for artefacts across ten levels and four worlds."
+genre = "Platformer"
+license = "Freeware download · public-domain code and data"
+source = "https://aminet.net/package/game/jump/SolidGold"
+featured = false
+
+[artwork_credit]
+author = "Gerrit Wille"
+license = "Public-domain game graphics"
+source = "https://openretro.org/amiga/solid-gold"
+
+[rom]
+url = "https://aminet.net/game/jump/SolidGold.adf"
+size = 901120
+sha256 = "81a08c1a73be2a5bc8e06f351572d3203d520293054ba833031268d6e7ffe0a6"
+file = "SolidGold.adf"

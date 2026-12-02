@@ -1,0 +1,17 @@
+title = "Core Escape"
+author = "Murilo M. Grosso"
+description = "Climb through caves, jungles, and mountains as lava rises behind you. Use the joystick to find a path and see how high you can reach."
+genre = "Action"
+license = "CC0-1.0"
+source = "https://github.com/murilomgrosso/Core-Escape/tree/8cdce9be1d4df120ba5a8fa3b8608876d287467f"
+
+[artwork_credit]
+author = "Murilo M. Grosso · in-game capture by RetroPort"
+license = "CC0-1.0"
+source = "https://github.com/murilomgrosso/Core-Escape/tree/8cdce9be1d4df120ba5a8fa3b8608876d287467f"
+
+[rom]
+url = "https://raw.githubusercontent.com/murilomgrosso/Core-Escape/8cdce9be1d4df120ba5a8fa3b8608876d287467f/bin/core-escape.asm.bin"
+size = 4096
+sha256 = "e0f65c4835ebfc709ab6710d79e04a7341c37de29a9bb439a740c02f789b0e75"
+file = "core-escape.bin"

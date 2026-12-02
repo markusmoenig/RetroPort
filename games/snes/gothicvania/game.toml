@@ -1,0 +1,18 @@
+title = "Gothicvania"
+author = "Tom D (donth77)"
+description = "Explore a haunted graveyard and fight skeletons and ghosts with a sword in this short action-platformer demo."
+genre = "Platformer"
+license = "MIT project · CC0 source artwork"
+source = "https://github.com/donth77/snes-homebrew/tree/v1.0.0"
+featured = true
+
+[artwork_credit]
+author = "Tom D and ansimuz"
+license = "MIT screenshot · CC0 source artwork"
+source = "https://github.com/donth77/snes-homebrew/blob/v1.0.0/media/gothicvania.png"
+
+[rom]
+url = "https://github.com/donth77/snes-homebrew/releases/download/v1.0.0/gothicvania.sfc"
+size = 524288
+sha256 = "11d32045c69839309490676fe2dd46e3385806f79c8dad279c2d1f4ffa6027df"
+file = "gothicvania.sfc"

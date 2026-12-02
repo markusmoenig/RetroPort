@@ -1,0 +1,21 @@
+[package]
+name = "retroport-apple"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+anyhow = "1"
+pollster = "0.4"
+retroport-controls = { path = "../../controls" }
+retroport-emulation = { path = "../../emulation" }
+retroport-rendering = { path = "../../rendering" }
+wgpu = { version = "30.0.2", default-features = false, features = ["metal", "std", "wgsl"] }
+egui = "0.36.2"
+retroport-library-ui = { path = "../../library-ui" }
+serde_json = "1"
+
+[build-dependencies]
+retroport-catalogue = { path = "../../catalog" }

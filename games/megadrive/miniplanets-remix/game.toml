@@ -1,0 +1,18 @@
+title = "Miniplanets REMIX"
+author = "Javier Degirolmo (Sik)"
+description = "Run and jump around tiny planets, collect crystals, and rescue Qisha’s children. Each world wraps around under your feet."
+genre = "Platformer"
+license = "zlib"
+source = "https://github.com/sikthehedgehog/miniplanets/tree/0ac9c395289cc5d0837c96d45e61a27300e8eebc"
+featured = true
+
+[artwork_credit]
+author = "Javier Degirolmo · in-game capture by RetroPort"
+license = "zlib"
+source = "https://github.com/sikthehedgehog/miniplanets/tree/0ac9c395289cc5d0837c96d45e61a27300e8eebc"
+
+[rom]
+url = "https://fredygames.com/bundles/miniplanets-remix/e8aee1b9fedc.gen"
+size = 524288
+sha256 = "e8aee1b9fedca87b638a7624709d7f6e1a2aff8a5222083346d1cd63963acbe7"
+file = "miniplanets-remix.gen"

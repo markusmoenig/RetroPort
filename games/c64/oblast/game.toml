@@ -1,0 +1,18 @@
+title = "Oblast"
+author = "Cameron Kaiser"
+description = "Dodge chain reactions, blast your way across a minefield, and clear targets in a fast arcade game."
+genre = "Arcade"
+license = "Floodgap Free Software License"
+source = "https://github.com/classilla/oblast"
+featured = false
+
+[artwork_credit]
+author = "Cameron Kaiser"
+license = "Floodgap Free Software License"
+source = "https://github.com/classilla/oblast/blob/main/pics/vice-screen-2025112522101417.png"
+
+[rom]
+url = "https://github.com/classilla/oblast/releases/download/1.0/oblastu.prg"
+size = 50566
+sha256 = "24c2fd648bd8e49598997628b055f12b624af5554cab3af2e643b738e4d1d456"
+file = "oblastu.prg"

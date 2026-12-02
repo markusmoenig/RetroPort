@@ -1,0 +1,18 @@
+title = "8 Bit Island"
+author = "gpowerf"
+description = "Explore a small island in a Commodore BASIC text adventure with 20 locations and multiple endings."
+genre = "Adventure"
+license = "MIT"
+source = "https://github.com/gpowerf/8bitisland"
+featured = false
+
+[artwork_credit]
+author = "RetroPort, based on gpowerf’s BASIC intro"
+license = "MIT"
+source = "https://github.com/gpowerf/8bitisland/blob/main/eadventure.bas"
+
+[rom]
+url = "https://raw.githubusercontent.com/gpowerf/8bitisland/main/eadventure.prg"
+size = 32525
+sha256 = "b0f6d28ba606623a8ec6b581bdb3d8a29c32f205ca09ee1cb63e26c4d9a8116c"
+file = "eadventure.prg"

@@ -1,0 +1,19 @@
+title = "µCity"
+author = "Antonio Niño Díaz"
+description = "Zone districts, lay roads and grow a city on a Game Boy Color."
+license = "GPL-3.0-or-later code · CC BY-SA 4.0 media"
+source = "https://github.com/AntonioND/ucity/tree/v1.3"
+
+genre = "City builder"
+featured = false
+
+[artwork_credit]
+author = "Antonio Niño Díaz"
+license = "CC BY-SA 4.0"
+source = "https://github.com/AntonioND/ucity/blob/master/screenshot.png"
+
+[rom]
+url = "https://github.com/AntonioND/ucity/releases/download/v1.3/ucity.gbc"
+size = 131_072
+sha256 = "9422ee2ca7b7ea1d46b58b2a429fff3f354dfd3e732dee1e7ae6220f148ce6e0"
+file = "ucity.gbc"

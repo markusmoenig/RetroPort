@@ -1,0 +1,646 @@
+<section id="retroport-tv" aria-label="RetroPort screen concept">
+  <header class="rp-header">
+    <div class="rp-brand"><span aria-hidden="true">▦</span> RetroPort</div>
+    <nav aria-label="RetroPort">
+      <button type="button" data-view="discover" aria-current="page">Discover</button>
+      <button type="button" data-view="library">Library</button>
+    </nav>
+  </header>
+
+  <main class="rp-content">
+    <section class="rp-feature" data-feature aria-labelledby="rp-feature-title" aria-roledescription="carousel">
+      <div class="rp-feature-art" aria-hidden="true"><img data-hero-art alt=""></div>
+      <div class="rp-feature-copy">
+        <p class="rp-kicker">Featured game</p>
+        <h1 id="rp-feature-title"></h1>
+        <p class="rp-meta" data-hero-meta></p>
+        <p class="rp-intro" data-hero-description></p>
+        <div class="rp-actions">
+          <button type="button" data-play class="rp-primary"><span aria-hidden="true">▶</span> <span data-play-label>Play</span></button>
+          <button type="button" data-details class="rp-secondary">Details</button>
+        </div>
+      </div>
+      <div class="rp-slides" data-slides role="group" aria-label="Featured games">
+        <button type="button" data-slide="-1" aria-label="Previous featured game">‹</button>
+        <span data-count aria-hidden="true"></span>
+        <button type="button" data-slide="1" aria-label="Next featured game">›</button>
+      </div>
+    </section>
+
+    <div class="rp-platforms" role="group" aria-label="Filter by platform">
+      <button type="button" data-platform="all" aria-pressed="true">All games</button>
+      <button type="button" data-platform="c64" aria-pressed="false">C64</button>
+      <button type="button" data-platform="amiga" aria-pressed="false">Amiga</button>
+      <button type="button" data-platform="gb" aria-pressed="false">Game Boy</button>
+      <button type="button" data-platform="gbc" aria-pressed="false">Game Boy Color</button>
+    </div>
+    <div class="rp-shelves">
+      <div data-recent hidden></div>
+      <div class="rp-shelves" data-shelves></div>
+    </div>
+    <p class="rp-status" role="status"></p>
+  </main>
+
+  <dialog class="rp-dialog" aria-labelledby="rp-dialog-title">
+    <div class="rp-dialog-inner">
+      <div class="rp-dialog-header">
+        <span class="rp-meta" data-dialog-context></span>
+        <button type="button" data-back class="rp-secondary">Back</button>
+      </div>
+      <img class="rp-dialog-art" data-dialog-art alt="">
+      <h2 id="rp-dialog-title"></h2>
+      <p data-dialog-summary></p>
+      <p class="rp-meta" data-dialog-credit></p>
+      <p class="rp-meta" data-dialog-license></p>
+      <button type="button" data-dialog-play class="rp-primary"><span aria-hidden="true">▶</span> <span data-dialog-play-label>Play</span></button>
+    </div>
+  </dialog>
+</section>
+
+<style>
+  #retroport-tv {
+    color-scheme: light dark;
+    --screen: light-dark(#e9efe9, #101717);
+    --text: light-dark(#142521, #f1f6ed);
+    --muted: light-dark(#445750, #a8b8af);
+    --surface: light-dark(#dbe6da, #202c29);
+    --line: light-dark(#b7c6bc, #45524c);
+    --active: light-dark(#21513d, #c2f48e);
+    --active-text: light-dark(#ffffff, #131e13);
+    --hero-ink: #f2f6ec;
+    --hero-muted: #cae2c3;
+    --gutter: clamp(12px, 3.2vw, 32px);
+    background: var(--screen);
+    border-radius: 16px;
+    color: var(--text);
+    font: 500 14px/1.4 system-ui, sans-serif;
+  }
+  #retroport-tv *, #retroport-tv *::before, #retroport-tv *::after { box-sizing: border-box; }
+  #retroport-tv [hidden] { display: none !important; }
+  #retroport-tv :is(h1, h2, p) { color: inherit; margin: 0; }
+  #retroport-tv button {
+    color: inherit;
+    font: inherit;
+    border: 1px solid transparent;
+    background: transparent;
+  }
+  #retroport-tv button:focus-visible { outline: 2px solid var(--focus, var(--active)); outline-offset: 3px; }
+  #retroport-tv .rp-header {
+    min-height: 60px;
+    padding: 9px max(88px, var(--gutter)) 9px var(--gutter);
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  #retroport-tv .rp-brand { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 780; letter-spacing: -.045em; }
+  #retroport-tv .rp-brand span {
+    display: grid;
+    place-items: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 6px;
+    background: var(--active);
+    color: var(--active-text);
+    font-size: 18px;
+    line-height: 1;
+  }
+  #retroport-tv nav, #retroport-tv .rp-platforms, #retroport-tv .rp-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  #retroport-tv nav button { color: var(--muted); font-weight: 650; padding: 6px 10px; border-radius: 6px; }
+  #retroport-tv nav button[aria-current] { color: var(--text); background: var(--surface); }
+  #retroport-tv .rp-content { padding: 0 var(--gutter) 26px; }
+  #retroport-tv .rp-feature {
+    --focus: #d7ffae;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-content: end;
+    min-height: clamp(255px, 36vw, 324px);
+    border-radius: 14px;
+    background: var(--tint, #16291e);
+    color: var(--hero-ink);
+  }
+  #retroport-tv .rp-feature-art { position: absolute; z-index: -1; inset: 0; border-radius: inherit; overflow: hidden; }
+  #retroport-tv .rp-feature-art img {
+    display: block;
+    margin-left: auto;
+    width: 76%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    image-rendering: pixelated;
+  }
+  #retroport-tv .rp-feature-art::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(0deg, #0b1211ad 0%, transparent 42%),
+      linear-gradient(90deg, var(--tint) 3%, var(--tint) 27%, transparent 73%);
+  }
+  #retroport-tv .rp-feature-copy { padding: 26px clamp(18px, 4vw, 42px); max-width: min(520px, 68%); }
+  #retroport-tv .rp-kicker { margin-bottom: 10px; text-transform: uppercase; color: var(--hero-muted); font-size: 11px; letter-spacing: .15em; font-weight: 750; }
+  #retroport-tv #rp-feature-title {
+    font-size: clamp(32px, 6.2vw, 65px);
+    font-weight: 830;
+    line-height: .99;
+    letter-spacing: -.06em;
+    text-wrap: balance;
+  }
+  #retroport-tv .rp-meta { color: var(--muted); font-size: 12px; font-weight: 640; }
+  #retroport-tv .rp-feature .rp-meta { color: var(--hero-muted); margin-top: 10px; }
+  #retroport-tv .rp-intro { max-width: 34ch; margin: 10px 0 17px; font-size: 14px; }
+  #retroport-tv :is(.rp-primary, .rp-secondary) { padding: 8px 15px; border-radius: 7px; font-weight: 720; }
+  #retroport-tv .rp-primary { background: var(--active); color: var(--active-text); }
+  #retroport-tv .rp-feature .rp-primary { background: #c2f48e; color: #131e13; }
+  #retroport-tv .rp-secondary { border-color: var(--line); background: var(--surface); }
+  #retroport-tv .rp-feature .rp-secondary { background: #13221dea; border-color: #bcdfaa66; }
+  #retroport-tv .rp-primary span[aria-hidden] { font-size: 10px; margin-right: 4px; }
+  #retroport-tv .rp-slides {
+    position: absolute;
+    right: 16px;
+    bottom: 17px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  #retroport-tv .rp-slides button { background: #111c18f2; border-color: #bcdfaa66; border-radius: 50%; width: 36px; height: 36px; padding: 0; font-size: 24px; line-height: 1; }
+  #retroport-tv .rp-platforms { padding: 20px 0 16px; gap: 6px 8px; }
+  #retroport-tv .rp-platforms button { border-color: var(--line); border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 700; }
+  #retroport-tv .rp-platforms button[aria-pressed="true"] { color: var(--active-text); background: var(--active); border-color: var(--active); }
+  #retroport-tv .rp-shelves { display: grid; gap: 19px; }
+  #retroport-tv [data-shelves]:empty { display: none; }
+  #retroport-tv .rp-shelf h2 { font-size: 18px; font-weight: 770; letter-spacing: -.025em; margin-bottom: 8px; }
+  #retroport-tv .rp-shelf ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin: 0; padding: 0; list-style: none; }
+  #retroport-tv .rp-game { text-align: left; display: grid; width: 100%; gap: 3px; padding: 0 0 2px; border: 0; border-radius: 9px; }
+  #retroport-tv .rp-game img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; image-rendering: pixelated; border-radius: 9px; background: var(--surface); }
+  #retroport-tv .rp-game .rp-title { font-weight: 700; font-size: 13px; margin-top: 3px; }
+  #retroport-tv .rp-game .rp-meta { font-size: 11px; }
+  #retroport-tv .rp-game :is(.rp-title, .rp-meta) { padding-inline: 2px; }
+  #retroport-tv .rp-empty { padding: 6px 0 25px; color: var(--muted); }
+  #retroport-tv .rp-status { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  #retroport-tv .rp-dialog {
+    max-width: min(500px, calc(100% - 28px));
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    color: var(--text);
+    background: var(--screen);
+  }
+  #retroport-tv .rp-dialog::backdrop { background: #0b1211ce; }
+  #retroport-tv .rp-dialog-inner { display: grid; justify-items: start; gap: 8px; padding: 16px; }
+  #retroport-tv .rp-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; }
+  #retroport-tv .rp-dialog-art { width: 100%; max-height: 36vh; display: block; aspect-ratio: 16 / 9; object-fit: contain; image-rendering: pixelated; border-radius: 8px; background: var(--surface); }
+  #retroport-tv .rp-dialog h2 { font-size: 22px; font-weight: 780; }
+  #retroport-tv .rp-dialog [data-dialog-play] { margin-top: 4px; }
+  @media (max-width: 615px) {
+    #retroport-tv .rp-shelf ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #retroport-tv .rp-feature-copy { max-width: 85%; }
+  }
+  @media (max-width: 450px) {
+    #retroport-tv .rp-header { gap: 3px 9px; padding-right: var(--gutter); }
+    #retroport-tv .rp-feature { min-height: 0; display: flex; flex-direction: column; align-items: stretch; overflow: hidden; }
+    #retroport-tv .rp-feature-art { position: relative; inset: auto; aspect-ratio: 2.35 / 1; border-radius: 0; }
+    #retroport-tv .rp-feature-art img { width: 100%; object-position: center 45%; }
+    #retroport-tv .rp-feature-art::after { background: linear-gradient(0deg, var(--tint), transparent 44%); }
+    #retroport-tv .rp-feature-copy { padding: 5px 13px 13px; max-width: 100%; }
+    #retroport-tv .rp-slides { position: static; align-self: end; margin: 0 12px 11px; }
+    #retroport-tv .rp-platforms { padding-top: 14px; }
+  }
+  @media (pointer: coarse) {
+    #retroport-tv button { min-height: 44px; }
+    #retroport-tv .rp-slides button { width: 44px; }
+  }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById("retroport-tv");
+  const get = (selector) => root.querySelector(selector);
+  const all = (selector) => Array.from(root.querySelectorAll(selector));
+  const set = (selector, text) => { get(selector).textContent = text; };
+  const platforms = { all: "All games", c64: "C64", amiga: "Amiga", gb: "Game Boy", gbc: "Game Boy Color" };
+  const action = "Action & arcade";
+  const puzzle = "Puzzle & strategy";
+  const games = [
+    { id: "signal", name: "Signal Below", platform: "c64", shelf: action, genre: "Platformer",
+      summary: "Follow a lost signal through a cavern lit by the machinery you bring back online.",
+      tint: "#17251f", scene: "cave" },
+    { id: "tobu", name: "Tobu Tobu Girl", platform: "gb", shelf: action, genre: "Platformer",
+      summary: "Bounce, flap and dash skyward to rescue a runaway cat.", tint: "#303831",
+      credit: "Artwork by Tangram Games · CC BY 4.0", license: "MIT code · CC BY 4.0 art and audio",
+      src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACQAgMAAADy24gTAAAADFBMVEX///+qqqpVVVUAAAABM1s0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH4wEUFhwunBWlpAAAAuJJREFUWMPt0r9u00AYAPCvPSIGR7qpc18AKR2RsHSVeIFI9BolDJk60CWP4PIQfgQP5RlAPaiY6MDQiDUSYqKDJRrJINcf33d2/pyT1DeDPyVtzvfz9+dseOcZ0MIWtrCF/ylMTj2h1ude8FLrUSPkoonW9E/vqh+fAxsqGjOMd9W/1KfAZmShpqz1+km5pp0Kxgz5W6sdl+vYQtpN9Bn91RwurNYMNcNYL2PRJP9IRgTjUQVH2omqyaQ8BK1pjvjcwlMXVk3SFp9t2fjIQh1vg9zEauPMwlpYxnC4ujbcARP9xoV6G7SPaegHyzM9a4KXeltswlFcu9DvWLi3AWvrE4ADhtCpbQxr62OwyQBAPx5QEthMuVHZ1gbY7NIdBcpc0FT7GMpcCzh3twfTbZA6GDy4cDx3INTgpAY/LFwFqdXXFkbTMgfdYiGWM69DLE4CZDjmMTsD/K0nDxr7EK7DPT1AnCmcRp91dMtbY8QYUSMAQmphv4QvEVPEufqoo6+KrhwifkOcWpizqFro7yNeI+YK75VRFwABIiW9RzQIBcNqJgA1k3lAMCdoaI1xNJ+kXIdyEoQlNDKDQiEuoI5+DDIqUsIn6zAFVJ/W4HSQY1BBqEOzDl/lKJrhQXQrdsLCwisLO5ERGcP9GpwF6X5uIVr4dmKClKFwYS8VhchpGPnHwiszzmRKw6ifLpQZnXmmsJBoIVWgp2ov1WAOdLp04LTPD1elgh8Lpr3yxmUECAqNQt5n2OMb6WNkDQo0TwuQeAFXkqFEOMxAFcATOrVtnrKLtLxxdXLu+SxhYH+tYM+F0l0KPAavEHd+DoKuj6IuZNczYzfcuUXPiiOv4HN3vSMkPEub570RIC9C09xdV0D1mj8eR2EAL4xqnvcov4FfJmyGko7wu8kF+DR5/eXOI2XYVQJl8/HAnczEzOe9ufF8ysL3dfB/b3xh6A1DX/jeE6rUd2oDbbTRRhtttPEPxF+JEleYtLAe4QAAAABJRU5ErkJggg==" },
+    { id: "copper", name: "Copper Skies", platform: "amiga", shelf: action, genre: "Shoot ’em up",
+      summary: "Thread a courier ship through the storm clouds above a copper desert.",
+      tint: "#40251f", scene: "sky" },
+    { id: "circuit", name: "Night Circuit", platform: "c64", shelf: action, genre: "Racing",
+      summary: "Keep your line on a seaside circuit under a violet night sky.",
+      tint: "#211d3b", scene: "road" },
+    { id: "ucity", name: "µCity", platform: "gbc", shelf: puzzle, genre: "City builder",
+      summary: "Zone districts, lay roads and grow a city on a Game Boy Color.", tint: "#123c35",
+      credit: "Artwork by Antonio Niño Díaz · CC BY-SA 4.0", license: "GPL-3.0-or-later code · CC BY-SA 4.0 media",
+      src: "data:image/png;base64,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" },
+    { id: "harbour", name: "Harbour Shift", platform: "amiga", shelf: puzzle, genre: "Logic puzzle",
+      summary: "Move freight through a narrow harbour before the tide turns.",
+      tint: "#15302f", scene: "dock" },
+    { id: "relay", name: "Relay Station", platform: "c64", shelf: puzzle, genre: "Logic puzzle",
+      summary: "Reconnect a chain of relays across a silent antenna field.",
+      tint: "#282341", scene: "radio" },
+    { id: "garden", name: "Clockwork Garden", platform: "amiga", shelf: puzzle, genre: "Logic puzzle",
+      summary: "Route water through an overgrown greenhouse, one valve at a time.",
+      tint: "#193629", scene: "garden" },
+  ];
+  const featuredIds = ["signal", "tobu", "copper", "ucity"];
+  const byId = new Map(games.map(game => [game.id, game]));
+  const state = { view: "discover", platform: "all", selected: {}, played: [] };
+  const dialog = get("dialog");
+  let dialogGame;
+  let playedInDialog = false;
+
+  function paintScene(scene) {
+    const canvas = document.createElement("canvas");
+    canvas.width = 192;
+    canvas.height = 108;
+    const ctx = canvas.getContext("2d");
+    const rect = (color, x, y, w, h) => {
+      ctx.fillStyle = color;
+      ctx.fillRect(x, y, w, h);
+    };
+    const polygon = (color, points) => {
+      ctx.beginPath();
+      points.forEach(([x, y], i) => i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y));
+      ctx.fillStyle = color;
+      ctx.fill();
+    };
+    const specks = (colors, top, height, count) => {
+      for (let i = 0; i < count; i++) {
+        const x = (i * 73 + i * i * 11) % 192;
+        const y = top + (i * 31 + i * i * 7) % height;
+        rect(colors[i % colors.length], x, y, i % 4 === 0 ? 2 : 1, 1);
+      }
+    };
+    const disc = (color, x, y, radius) => {
+      for (let d = -radius; d <= radius; d++) {
+        const w = Math.floor(Math.sqrt(radius * radius - d * d));
+        rect(color, x - w, y + d, 2 * w + 1, 1);
+      }
+    };
+    const ridge = (color, y, peak, period) => {
+      for (let x = 0; x < 192; x += 3) {
+        const bump = Math.floor(Math.abs((x % period) - period / 2) * peak / (period / 2));
+        rect(color, x, y + bump, 3, 108 - y - bump);
+      }
+    };
+
+    if (scene === "cave") {
+      rect("#17251f", 0, 0, 192, 108);
+      for (const [color, x, y, w, h] of [
+        ["#203d30", 55, 11, 120, 84], ["#294b37", 79, 22, 105, 69], ["#3e6142", 105, 35, 61, 48],
+        ["#54824c", 118, 43, 36, 38], ["#739458", 131, 50, 19, 30],
+      ]) rect(color, x, y, w, h);
+      for (let i = 0; i < 26; i++) {
+        const x = i * 8;
+        const ceil = 5 + (i * 11 + i * i) % 27;
+        const floor = 88 + (i * 7 + i * i * 2) % 14;
+        rect("#39543b", x, 0, 8, ceil + 3);
+        rect("#24382a", x, 0, 8, ceil);
+        rect("#678451", x, floor - 2, 8, 3);
+        rect("#2b4130", x, floor, 8, 108 - floor);
+      }
+      specks(["#536b43", "#8a9f62"], 18, 76, 120);
+      for (const [x, y, w] of [[40, 68, 28], [76, 78, 30], [114, 71, 53], [174, 62, 18]]) {
+        rect("#91a560", x, y, w, 2);
+        rect("#314c32", x, y + 2, w, 4);
+        rect("#263b2d", x + 2, y + 6, w - 4, 3);
+      }
+      rect("#2b4231", 145, 47, 18, 24);
+      rect("#aec87a", 147, 49, 14, 2);
+      rect("#547941", 149, 55, 10, 15);
+      rect("#d2ee83", 150, 56, 8, 11);
+      rect("#e5efaf", 127, 60, 5, 4);
+      rect("#c4d783", 126, 64, 7, 5);
+      rect("#101f19", 130, 61, 2, 2);
+      rect("#18281e", 126, 69, 2, 2);
+      rect("#18281e", 131, 69, 2, 2);
+    } else if (scene === "sky") {
+      rect("#493749", 0, 0, 192, 108);
+      for (const [n, color] of ["#65404b", "#955259", "#b86758", "#dc855f", "#e99c6b"].entries()) {
+        rect(color, 0, 18 + n * 11, 192, 14);
+      }
+      disc("#ffe0a0", 143, 51, 23);
+      for (let i = 0; i < 8; i++) {
+        rect("#d78c69", 7 + (i * 47) % 175, 35 + i * 5, 15 + (i * 7) % 47, 2);
+      }
+      ridge("#8a4f58", 67, 24, 75);
+      ridge("#643d4a", 78, 27, 57);
+      ridge("#442d3b", 92, 16, 44);
+      polygon("#322b3d", [[93, 60], [111, 61], [119, 56], [134, 60], [145, 60], [137, 65], [106, 66]]);
+      rect("#ffe4a0", 94, 62, 13, 1);
+      rect("#e68f76", 89, 63, 12, 2);
+      rect("#f0b191", 126, 59, 7, 2);
+    } else if (scene === "road") {
+      rect("#252544", 0, 0, 192, 108);
+      specks(["#74618e", "#b099b8"], 2, 50, 66);
+      disc("#dc87ae", 140, 35, 19);
+      for (let y = 42; y < 55; y += 4) rect("#583b61", 117, y, 47, 2);
+      ridge("#472f59", 37, 22, 46);
+      ridge("#342951", 46, 17, 37);
+      rect("#372e4f", 0, 61, 192, 47);
+      polygon("#594563", [[114, 57], [132, 57], [190, 108], [45, 108]]);
+      polygon("#2d2a45", [[117, 58], [129, 58], [177, 108], [60, 108]]);
+      for (let i = 0; i < 7; i++) rect("#d287a8", 124 - i * i / 6, 61 + i * i, 1 + i / 2, 1 + i / 2);
+      rect("#704774", 93, 92, 25, 8);
+      rect("#e98ba6", 95, 92, 21, 3);
+      rect("#161a35", 98, 88, 16, 4);
+      rect("#b492b3", 99, 88, 14, 1);
+      rect("#ffb68c", 94, 96, 5, 2);
+      rect("#ffb68c", 112, 96, 5, 2);
+    } else if (scene === "dock") {
+      rect("#155354", 0, 0, 192, 108);
+      specks(["#237374", "#3a8480", "#1d6467"], 0, 108, 240);
+      for (const [x, y, w, h] of [[4, 30, 57, 34], [78, 0, 23, 80], [81, 23, 84, 25], [130, 69, 62, 20]]) {
+        rect("#224844", x + 2, y + 3, w, h);
+        rect("#bf9e62", x, y, w, h);
+        rect("#a07a53", x, y + h - 3, w, 3);
+        for (let dx = x + 4; dx < x + w; dx += 5) rect("#ad8e57", dx, y, 1, h - 3);
+      }
+      for (const [x, y, color] of [[84, 28, "#e1ad66"], [107, 30, "#d67c5e"], [116, 30, "#876378"], [107, 36, "#c69e66"], [151, 74, "#d67c5e"], [161, 75, "#d5b76c"], [31, 40, "#e1ad66"]]) {
+        rect("#795c4d", x + 1, y + 2, 9, 5);
+        rect(color, x, y, 9, 5);
+      }
+      for (const [x, y, color] of [[109, 54, "#d7bf9c"], [67, 83, "#c1d8b4"], [174, 14, "#df9b6d"]]) {
+        polygon(color, [[x, y + 3], [x + 6, y], [x + 19, y], [x + 22, y + 3], [x + 18, y + 6], [x + 6, y + 6]]);
+        rect("#253b39", x + 7, y + 1, 7, 4);
+      }
+    } else if (scene === "radio") {
+      rect("#282341", 0, 0, 192, 108);
+      specks(["#71668e", "#b49bbd"], 0, 70, 92);
+      disc("#d4a8bd", 144, 31, 20);
+      ridge("#595278", 55, 22, 64);
+      ridge("#44385e", 66, 22, 70);
+      ridge("#352c48", 80, 16, 29);
+      for (const [x, y, h] of [[74, 80, 22], [112, 85, 30], [150, 79, 31]]) {
+        rect("#655577", x - 6, y - 2, 14, 10);
+        rect("#ae82a2", x, y - h, 3, h);
+        rect("#be9dba", x - 7, y - h + 5, 17, 2);
+        rect("#df9a9c", x, y - h - 3, 3, 3);
+        rect("#e0ba94", x - 3, y + 1, 4, 3);
+      }
+    } else {
+      rect("#21392e", 0, 0, 192, 108);
+      for (let row = 0; row < 6; row++) {
+        for (let col = 0; col < 11; col++) {
+          const x = col * 19 - 5;
+          const y = row * 18;
+          const colors = ["#406541", "#567647", "#79904e", "#376152"];
+          rect(colors[(col * 7 + row * 3 + col * row) % 4], x + 2, y + 2, 15, 13);
+          for (let i = 0; i < 4; i++) {
+            rect(i % 2 === 0 ? "#c1c17a" : "#9eac66", x + 4 + i * 3, y + 4 + (col + i * 5) % 7, 2, 2);
+          }
+        }
+      }
+      rect("#222e29", 71, 24, 111, 42);
+      rect("#865f46", 75, 28, 103, 34);
+      rect("#c2a467", 78, 31, 97, 28);
+      rect("#416946", 81, 34, 91, 22);
+      rect("#a1bd79", 85, 43, 84, 3);
+      for (let x = 91; x <= 161; x += 14) {
+        rect("#7aaa7d", x, 37, 2, 15);
+        rect("#e0ae6b", x - 1, 42, 4, 4);
+      }
+    }
+    return canvas.toDataURL();
+  }
+
+  for (const game of games) {
+    if (game.scene) game.src = paintScene(game.scene);
+  }
+
+  function art(img, game) {
+    img.src = game.src;
+    img.style.objectPosition = game.id === "tobu" ? "center 44%" : "";
+  }
+
+  function featuredGames() {
+    return state.platform === "all" ? featuredIds.map(id => byId.get(id)) : games.filter(matchesPlatform);
+  }
+
+  function currentFeature(list = featuredGames()) {
+    return list.find(game => game.id === state.selected[state.platform]) ?? list[0];
+  }
+
+  function renderFeature() {
+    const list = featuredGames();
+    const game = currentFeature(list);
+    const index = list.indexOf(game);
+    const feature = get("[data-feature]");
+    feature.hidden = state.view !== "discover";
+    feature.style.setProperty("--tint", game.tint);
+    art(get("[data-hero-art]"), game);
+    set("#rp-feature-title", game.name);
+    set("[data-hero-meta]", platforms[game.platform] + " · " + game.genre);
+    set("[data-hero-description]", game.summary);
+    set("[data-play-label]", state.played.includes(game.id) ? "Continue" : "Play");
+    get("[data-slides]").hidden = list.length < 2;
+    set("[data-count]", (index + 1) + " / " + list.length);
+  }
+
+  function addShelf(container, name, selection) {
+    if (selection.length === 0) return;
+    const section = document.createElement("section");
+    section.className = "rp-shelf";
+    const heading = document.createElement("h2");
+    heading.textContent = name;
+    const list = document.createElement("ul");
+    for (const game of selection) {
+      const item = document.createElement("li");
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "rp-game cursor-interaction";
+      button.dataset.game = game.id;
+      const image = document.createElement("img");
+      image.alt = "";
+      art(image, game);
+      const title = document.createElement("span");
+      title.className = "rp-title";
+      title.textContent = game.name;
+      const platform = document.createElement("span");
+      platform.className = "rp-meta";
+      platform.textContent = platforms[game.platform];
+      button.append(image, title, platform);
+      item.append(button);
+      list.append(item);
+    }
+    section.append(heading, list);
+    container.append(section);
+  }
+
+  function matchesPlatform(game) {
+    return state.platform === "all" || game.platform === state.platform;
+  }
+
+  function renderRecent() {
+    const container = get("[data-recent]");
+    const recent = state.played.map(id => byId.get(id)).filter(matchesPlatform);
+    container.replaceChildren();
+    container.hidden = state.view !== "library" && recent.length === 0;
+    addShelf(container, "Continue playing", recent);
+    if (state.view === "library" && recent.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "rp-empty";
+      empty.textContent = "No games played" + (state.platform === "all" ? " yet." : " on " + platforms[state.platform] + " yet.");
+      container.append(empty);
+    }
+  }
+
+  function renderShelves() {
+    renderRecent();
+    const shelves = get("[data-shelves]");
+    shelves.replaceChildren();
+    if (state.view !== "discover") return;
+    if (state.platform === "all") {
+      addShelf(shelves, action, games.filter(game => game.shelf === action));
+      addShelf(shelves, puzzle, games.filter(game => game.shelf === puzzle));
+    } else {
+      addShelf(shelves, platforms[state.platform] + " games", games.filter(matchesPlatform));
+    }
+  }
+
+  function render() {
+    for (const button of all("[data-view]")) {
+      if (button.dataset.view === state.view) button.setAttribute("aria-current", "page");
+      else button.removeAttribute("aria-current");
+    }
+    for (const button of all("[data-platform]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.platform === state.platform));
+    }
+    renderFeature();
+    renderShelves();
+  }
+
+  function save() {
+    window.openai?.setWidgetState?.({
+      modelContent: { platform: platforms[state.platform], featured: currentFeature().name },
+      privateContent: { ...state },
+    })?.catch(() => {});
+  }
+
+  function restore(snapshot) {
+    const previous = snapshot?.privateContent;
+    if (!previous) return;
+    const restored = {
+      view: previous.view === "library" ? "library" : "discover",
+      platform: Object.hasOwn(platforms, previous.platform) ? previous.platform : "all",
+      selected: Object.fromEntries(Object.entries(previous.selected ?? {})
+        .filter(([platform, id]) => Object.hasOwn(platforms, platform) && byId.has(id))),
+      played: Array.isArray(previous.played) ? [...new Set(previous.played.filter(id => byId.has(id)))] : [],
+    };
+    if (JSON.stringify(restored) === JSON.stringify(state)) return;
+    Object.assign(state, restored);
+    render();
+  }
+
+  function showGame(game, playing) {
+    const wasPlayed = state.played.includes(game.id);
+    dialogGame = game;
+    art(get("[data-dialog-art]"), game);
+    set("#rp-dialog-title", game.name);
+    set("[data-dialog-context]", playing ? "Play preview · " + platforms[game.platform] : platforms[game.platform] + " · " + game.genre);
+    set("[data-dialog-summary]", game.summary);
+    set("[data-dialog-credit]", game.credit ?? "Sample catalog entry");
+    set("[data-dialog-license]", game.license ?? "");
+    set("[data-dialog-play-label]", wasPlayed ? "Continue" : "Play");
+    get("[data-dialog-play]").hidden = playing;
+    if (!dialog.open) dialog.showModal();
+    if (playing) {
+      get("[data-back]").focus();
+      state.played = [game.id, ...state.played.filter(id => id !== game.id)];
+      playedInDialog = true;
+      renderFeature();
+      save();
+    }
+  }
+
+  dialog.addEventListener("close", () => {
+    if (!playedInDialog) return;
+    playedInDialog = false;
+    const id = document.activeElement?.closest("[data-recent] [data-game]")?.dataset.game;
+    renderRecent();
+    if (id) get('[data-recent] [data-game="' + id + '"]')?.focus({ preventScroll: true });
+  });
+
+  root.addEventListener("click", event => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    if (button.hasAttribute("data-view")) {
+      state.view = button.dataset.view;
+      render();
+      save();
+    } else if (button.hasAttribute("data-platform")) {
+      state.platform = button.dataset.platform;
+      render();
+      const count = games.filter(matchesPlatform).length;
+      set(".rp-status", platforms[state.platform] + (state.view === "discover" ? " · " + count + (count === 1 ? " game" : " games") : ""));
+      save();
+    } else if (button.hasAttribute("data-slide")) {
+      const list = featuredGames();
+      const index = (list.indexOf(currentFeature(list)) + Number(button.dataset.slide) + list.length) % list.length;
+      state.selected[state.platform] = list[index].id;
+      renderFeature();
+      set(".rp-status", list[index].name + " · " + platforms[list[index].platform]);
+      save();
+    } else if (button.hasAttribute("data-game")) {
+      showGame(byId.get(button.dataset.game), false);
+    } else if (button.hasAttribute("data-play") || button.hasAttribute("data-details")) {
+      showGame(currentFeature(), button.hasAttribute("data-play"));
+    } else if (button.hasAttribute("data-dialog-play")) {
+      showGame(dialogGame, true);
+    } else if (button.hasAttribute("data-back")) {
+      dialog.close();
+    }
+  });
+
+  root.addEventListener("keydown", event => {
+    const axes = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+    if (!Object.hasOwn(axes, event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
+    const controls = (dialog.open ? Array.from(dialog.querySelectorAll("button")) : all("button"))
+      .filter(button => !button.closest("[hidden], dialog:not([open])"));
+    const origin = event.target.closest("button");
+    if (!controls.includes(origin)) return;
+    const [x, y] = axes[event.key];
+    const center = button => {
+      const box = button.getBoundingClientRect();
+      return [box.left + box.width / 2, box.top + box.height / 2];
+    };
+    const [ox, oy] = center(origin);
+    let best;
+    let distance = Infinity;
+    for (const button of controls) {
+      if (button === origin) continue;
+      const [bx, by] = center(button);
+      const along = (bx - ox) * x + (by - oy) * y;
+      const across = Math.abs((bx - ox) * y - (by - oy) * x);
+      if (along <= 2 || across > along * 2) continue;
+      const score = along + across * 3;
+      if (score < distance) {
+        best = button;
+        distance = score;
+      }
+    }
+    if (best) {
+      event.preventDefault();
+      best.focus();
+    }
+  });
+
+  for (const button of all("button")) button.classList.add("cursor-interaction");
+  window.addEventListener("openai:set_globals", event => {
+    restore(event.detail?.globals?.widgetState);
+  });
+  render();
+  restore(window.openai?.widgetState);
+})();
+</script>

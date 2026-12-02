@@ -1,0 +1,32 @@
+[package]
+name = "retroport"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["apple/player", "catalog", "controls", "emulation", "library-ui", "rendering", "web-client"]
+default-members = ["."]
+resolver = "3"
+
+[dependencies]
+anyhow = "1"
+cpal = "0.17.3"
+egui = "0.36.2"
+egui-winit = { version = "0.36.2", default-features = false, features = ["links"] }
+pollster = "0.4"
+retroport-controls = { path = "controls" }
+retroport-emulation = { path = "emulation" }
+retroport-rendering = { path = "rendering" }
+retroport-library-ui = { path = "library-ui" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+ureq = { version = "3.4.2", default-features = false, features = ["rustls"] }
+url = "2"
+wgpu = { version = "30.0.2", default-features = false, features = ["metal", "std", "wgsl"] }
+winit = { version = "0.30.13", default-features = false, features = ["rwh_06"] }
+
+[build-dependencies]
+cc = "1"
+retroport-catalogue = { path = "catalog" }

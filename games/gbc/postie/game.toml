@@ -1,0 +1,18 @@
+title = "Postie"
+author = "invertedHat"
+description = "Wall-jump and throw bounce balls to race up a castle tower in a precision platformer inspired by Celeste."
+genre = "Platformer"
+license = "MIT code · CC BY 4.0 assets"
+source = "https://github.com/inverted-hat/postie"
+featured = true
+
+[artwork_credit]
+author = "invertedHat"
+license = "CC BY 4.0"
+source = "https://invertedhat.itch.io/postie"
+
+[rom]
+url = "https://raw.githubusercontent.com/gbdev/database/master/entries/postie/Postie-1.1.gbc"
+size = 262144
+sha256 = "a2dfc32e5468fa0a8d2529bfc344528517b7615ad104f264e400c67c5b314a98"
+file = "Postie-1.1.gbc"

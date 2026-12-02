@@ -1,0 +1,12 @@
+[package]
+name = "retroport-emulation"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+crossbeam-queue = "0.3.12"
+libloading = "0.8.9"
+
+[build-dependencies]
+cc = "1"
